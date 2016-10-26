@@ -36,8 +36,20 @@ resources :star_masters, :only => [:show]
 以下のようなURLを叩くとshowメソッドが呼ばれて画像が表示される
 http://localhost:3000/ja/star_masters/1
 
+取得した画像をimage_tagで表示する    
+例：
+```rb
+module ApplicationHelper
+  def star_image_tag(star_master)
+    path =  star_master_path(star_master, format: star_master.extension)
+    image_tag path
+  end
+end
+```
+例ではApplicationで使えるようにApplication Helperに定義している。Application Helper に定義しなくても良い
 
 * 参考
+
 http://b0npu.hatenablog.com/entry/2016/05/08/113752
 
 http://sha.ngri.la/index.php/Railsで画像をデータベースに登録し表示する%E3%80%82
