@@ -6,7 +6,7 @@ No route matches {:action=>"show", :controller=>"traveler_bookings", :locale=>:j
 
 その場合、以下のような方法でControler, Actionを指定できる
 ```rb
-<%= form_for(@booking,url: {controler: "traveler_booking", action: "create" }, html: { class: "form-horizontal"} ) do |f| %>
+<%= form_for(@booking,url: {controler: "traveler_bookings", action: "create" }, html: { class: "form-horizontal"} ) do |f| %>
   <%= render "form", f: f %>
 <% end %>
 ```
